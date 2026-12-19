@@ -1,0 +1,9 @@
+INTERVIEW_PREP.md
+.next/
+node_modules/
+next-env.d.ts
+*.tsbuildinfo
+.vercel/
+.env*
+coverage/
+*.log
