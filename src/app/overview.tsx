@@ -33,8 +33,8 @@ function ThemeSwitch() {
 
   return (
     <button className="theme-switch ml-auto md:ml-0" onClick={toggle}>
-      <span className="to-light"><Sun size={17} /> <span>Light mode</span></span>
-      <span className="to-dark"><Moon size={17} /> <span>Dark mode</span></span>
+      <span className="to-light"><Sun size={18} /><span className="sr-only">Switch to light mode</span></span>
+      <span className="to-dark"><Moon size={18} /><span className="sr-only">Switch to dark mode</span></span>
     </button>
   );
 }

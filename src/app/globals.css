@@ -28,34 +28,19 @@ header {
   background: var(--panel);
 }
 .theme-switch {
-  padding: 8px 11px;
+  padding: 10px;
   border: 1px solid var(--line);
   border-radius: 9px;
-  font-size: 13px;
-  font-weight: 600;
-  white-space: nowrap;
 }
 .theme-switch:hover {
   border-color: var(--violet);
   color: var(--violet);
-}
-.theme-switch > span {
-  display: flex;
-  gap: 8px;
-  align-items: center;
 }
 :root[data-theme="light"] .to-light,
 :root:not([data-theme="light"]) .to-dark {
   display: none;
 }
 @media (max-width: 480px) {
-  .theme-switch span span {
-    position: absolute;
-    clip-path: inset(50%);
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-  }
   header h1 { font-size: 13px; }
 }
 body {
